@@ -4,7 +4,11 @@ The computational domain (see Fig.) includes **inlet** region, **outlet** region
 
 During validation several parameters were varied to study their influence on the resulting distribution of wall shear stress:
 - turbulence model (k-w SST, k-e)
-- inlet conditions (k, w, e)
+- inlet conditions (k, omega, epsilon)
 - grid resolution (y+)
 
 [OpenFOAM files are located in the repository](https://github.com/unicfdlab/rfbr-nsfc-2021/tree/main/validation-backwardStep-2D)
+
+Results of k-epsilon model validation are present on fig:
+
+![https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/ke.png]()
