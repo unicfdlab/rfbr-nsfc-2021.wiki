@@ -9,14 +9,14 @@ During validation several parameters were varied to study their influence on the
 
 [OpenFOAM files are located in the repository](https://github.com/unicfdlab/rfbr-nsfc-2021/tree/main/validation-backwardStep-2D)
 
-Results of k-epsilon model validation are presented on fig:
+Results of k-epsilon model validation are presented on fig. Vertical axis -- wall shear stress divided by density, horizontal axis -- non-dimensional distance from the step.
 
 ![](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/ke.png)
 
-Results of k-omega validation are presented on fig:
+Results of k-omega validation are presented on the next fig. Vertical axis -- wall shear stress divided by density, horizontal axis -- non-dimensional distance from the step.
 
 ![](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/kw.png)
 
-Comparison of different velocity profiles is present on fig:
+Comparison of different velocity profiles is present on the next fig. 
 
 ![](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/Uprofile.png)
