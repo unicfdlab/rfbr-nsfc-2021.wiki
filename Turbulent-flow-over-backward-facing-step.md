@@ -13,10 +13,10 @@ Results of k-epsilon model validation are presented on fig. Vertical axis -- wal
 
 ![](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/ke.png)
 
-Results of k-omega validation are presented on the next fig. Vertical axis -- wall shear stress divided by density, horizontal axis -- non-dimensional distance from the step.
+Results of k-omega model validation are presented on the next fig. Vertical axis -- wall shear stress divided by density, horizontal axis -- non-dimensional distance from the step.
 
 ![](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/kw.png)
 
-Comparison of different velocity profiles is present on the next fig. 
+Comparison of different velocity profiles is present on the next fig. Vertical axis -- horizontal velocity, horizontal axis -- vertical distance from wall.
 
 ![](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/Uprofile.png)
