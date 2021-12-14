@@ -1,6 +1,6 @@
 The computational domain (see Fig.) includes **inlet** region, **outlet** region and rigid **walls**. The problem is described in [https://turbmodels.larc.nasa.gov/backstep_val.html](https://turbmodels.larc.nasa.gov/backstep_val.html) .
 
-[cfd-online.com discussion thread](https://www.cfd-online.com/Forums/openfoam-verification-validation/240069-pimplefoam-validation-square-jet-seabed-scour-numerical-model.html)
+Results can be discussed at [cfd-online.com discussion thread](https://www.cfd-online.com/Forums/openfoam-verification-validation/240069-pimplefoam-validation-square-jet-seabed-scour-numerical-model.html).
 
 ![backward facing step computational domain](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/backwardBC.png)
 
