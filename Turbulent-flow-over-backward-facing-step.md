@@ -9,6 +9,14 @@ During validation several parameters were varied to study their influence on the
 
 [OpenFOAM files are located in the repository](https://github.com/unicfdlab/rfbr-nsfc-2021/tree/main/validation-backwardStep-2D)
 
-Results of k-epsilon model validation are present on fig:
+Results of k-epsilon model validation are presented on fig:
 
-![https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/ke.png]()
+![](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/ke.png)
+
+Results of k-omega validation are presented on fig:
+
+![](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/kw.png)
+
+Comparison of different velocity profiles is present on fig:
+
+![](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-backwardStep-2D/Figures/Uprofile.png)
