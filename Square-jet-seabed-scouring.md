@@ -6,3 +6,4 @@ The problem of backward facing flow is formulated as follows:
 
 ![Sketch for calibration of numerical case settings](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-seabed-scouring-by-square-jet/Figs/jetStat.png)
 
+[OpenFOAM case for this problem is located in this repository](https://github.com/unicfdlab/rfbr-nsfc-2021/tree/main/validation-seabed-scouring-by-square-jet/hydrodynamics-calibration).
