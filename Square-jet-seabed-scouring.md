@@ -1,0 +1,8 @@
+The case validates coupled model of square jet hydrodynamics and seabed scouring (dynamics of seabed surface).
+
+To get matching between numerical results and physical data in the coupled model, settings of the case (initial and boundary conditions, numerical scheme setting and other parameters) must be adjusted. The adjustment is performed for the problem of backward facing step flow until the coincidence with the specified wall shear stress is not met.
+
+The problem of backward facing flow is formulated as follows:
+
+![Sketch for calibration of numerical case settings](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-seabed-scouring-by-square-jet/Figs/jetStat.png)
+
