@@ -9,7 +9,7 @@ Validation cases
 ----------------
 
 1. [[Turbulent flow over backward facing step]]
-2. Square jet seabed scouring
+2. [[Square jet seabed scouring]]
 3. Seabed scouring beneath cylinder
 
 
