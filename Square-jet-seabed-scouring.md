@@ -9,3 +9,5 @@ The problem of backward facing flow is formulated as follows:
 Here vertical distance **h** is measured from the bottom seabed to the centerline of jet inlet (of the height **b**).
 
 [OpenFOAM case for this problem is located in this repository](https://github.com/unicfdlab/rfbr-nsfc-2021/tree/main/validation-seabed-scouring-by-square-jet/hydrodynamics-calibration).
+
+[Test case with bed deformation on the coarse mesh](https://github.com/unicfdlab/rfbr-nsfc-2021/tree/main/validation-seabed-scouring-by-square-jet/testcase-deformationJet2D)
