@@ -11,3 +11,7 @@ Here vertical distance **h** is measured from the bottom seabed to the centerlin
 [OpenFOAM case for this problem is located in this repository](https://github.com/unicfdlab/rfbr-nsfc-2021/tree/main/validation-seabed-scouring-by-square-jet/hydrodynamics-calibration).
 
 [Test case with bed deformation on the coarse mesh](https://github.com/unicfdlab/rfbr-nsfc-2021/tree/main/validation-seabed-scouring-by-square-jet/testcase-deformationJet2D)
+
+[Case with seabead scouring after 60 seconds](https://github.com/unicfdlab/rfbr-nsfc-2021/tree/main/validation-seabed-scouring-by-square-jet/deycase-1)
+
+![Flow field and seabed scouring after 60 seconds of process](https://github.com/unicfdlab/rfbr-nsfc-2021/blob/main/validation-seabed-scouring-by-square-jet/Figs/dey-60s.png)
