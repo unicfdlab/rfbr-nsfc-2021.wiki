@@ -11,7 +11,7 @@ Validation cases
 1. [[Turbulent flow over backward facing step]]
 2. [[Square jet seabed scouring]]
 3. Seabed scouring beneath cylinder
-4. [Numerical Simulation of Ka4 70 propeller hydrodynamics](https://github.com/unicfdlab/rfbr-nsfc-2021/wiki/Numerical-Simulation-of-Ka4-70-propeller-hydrodynamics)
+4. [Numerical Simulation of Ka4-70 propeller hydrodynamics](https://github.com/unicfdlab/rfbr-nsfc-2021/wiki/Numerical-Simulation-of-Ka4-70-propeller-hydrodynamics)
 
 
 Source code
