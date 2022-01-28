@@ -1,4 +1,4 @@
-The actual task of the shipbuilding industry is the calculation of the submerged propeller and its interaction with the wall. The Ka 4-70 propeller was taken as the object of modeling.
+The actual task of the shipbuilding industry is the calculation of the submerged propeller and its interaction with the wall. The Ka4-70 propeller was taken as the object of modeling.
 Initial data for modeling are following:
 * Propellers diameter D = 0.1 m;
 * The angular speed of rotation of the propeller is 500 RPM;
