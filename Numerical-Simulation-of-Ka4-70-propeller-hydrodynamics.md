@@ -16,4 +16,4 @@ During the simulation an influence of different parameters where investigated:
 
 Also, all of the results were compared with ACMI modeling.
 Results of investigation and other information you can see on the following page:
-[Numerical Sumilation of Ka4-70 propeller hydrodynamics ](https://github.com/AndreyBritov/Ka4-70/blob/main/Numerical%20Simulation%20of%20propeller%20hydrodynamics.pdf)
+[Numerical Simulation of Ka4-70 propeller hydrodynamics ](https://github.com/AndreyBritov/Ka4-70/blob/main/Numerical%20Simulation%20of%20propeller%20hydrodynamics.pdf)
